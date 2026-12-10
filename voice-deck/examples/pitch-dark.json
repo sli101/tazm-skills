@@ -1,0 +1,20 @@
+{
+ "title": "أدوات الذكاء الاصطناعي لشغلك",
+ "lang": "ar-KW",
+ "theme": {"bg": "#101321", "ink": "#f5f5f7", "accent": "#7c3aed", "card": "#1d2238", "font": "Cairo"},
+ "slides": [
+  {"type": "title", "title": "أدوات الذكاء الاصطناعي", "sub": "اجتماع الفريق · الأحد", "keywords": ["البداية"]},
+  {"type": "cards", "title": "أدوات نستخدمها", "keywords": ["ادوات", "بطاقات", "الذكاء"], "items": [
+   {"name": "ChatGPT", "note": "كتابة", "value": 90},
+   {"name": "Claude", "note": "مهام وملفات", "value": 80},
+   {"name": "Gemini", "note": "بحث", "value": 70},
+   {"name": "Canva", "note": "تصميم", "value": 60},
+   {"name": "CapCut", "note": "فيديو", "value": 55},
+   {"name": "Notion AI", "note": "ملاحظات", "value": 40},
+   {"name": "Perplexity", "note": "مصادر", "value": 35},
+   {"name": "ElevenLabs", "note": "صوت", "value": 20}
+  ]},
+  {"type": "bullets", "title": "الخطة الجاية", "items": ["نجرب أداة وحدة كل أسبوع", "كل واحد يكتب وش وفّرت عليه", "نقرر بآخر الشهر"], "keywords": ["خطه"]},
+  {"type": "question", "title": "أي أداة تستخدم أكثر؟", "options": ["ChatGPT", "Claude", "Gemini"], "keywords": ["استبيان", "سؤال"]}
+ ]
+}
